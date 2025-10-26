@@ -1,70 +1,119 @@
-<hi>Github pages test</hi>
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perfil de Alanys Ortega</title>
+    <title>Alanys Ortega - Portafolio de Data Science y Proyectos</title>
     
     <style>
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fuente ligeramente diferente */
-            background-color: #ffe0f0; /* Color de fondo: Rosa muy claro */
-            color: #4a4a4a; /* Color de texto: Gris oscuro */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffe0f0; /* Fondo: Rosa muy claro */
+            color: #4a4a4a;
             margin: 0;
-            padding: 40px;
+            padding: 40px 20px;
             text-align: center;
         }
         .container {
             max-width: 800px;
             margin: 0 auto;
-            background-color: #ffffff; /* Fondo blanco para el contenido principal */
+            background-color: #ffffff;
             padding: 30px;
-            border-radius: 15px; /* Bordes más redondeados */
-            box-shadow: 0 8px 16px rgba(255, 105, 180, 0.2); /* Sombra con toque rosado */
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(255, 105, 180, 0.2);
+            text-align: left; /* Alineamos el contenido a la izquierda para mejor lectura */
         }
         h1 {
-            color: #ff69b4; /* Color de título principal: Rosa fuerte (Hot Pink) */
+            color: #ff69b4; /* Título principal: Hot Pink */
             margin-bottom: 10px;
-            font-size: 2.5em; /* Título un poco más grande */
+            font-size: 2.5em;
+            text-align: center;
         }
         h2 {
-            color: #d81b60; /* Color de subtítulo: Rosa oscuro/magenta */
-            border-bottom: 2px solid #f48fb1; /* Línea separadora rosa claro */
+            color: #d81b60; /* Subtítulo: Rosa oscuro/magenta */
+            border-bottom: 2px solid #f48fb1;
             padding-bottom: 8px;
             margin-top: 30px;
         }
         .emoji {
             font-size: 2.5em;
+            text-align: center;
+            display: block;
+        }
+        .project-link {
+            display: inline-block;
+            background-color: #28a745; /* Botón verde para proyectos (contraste) */
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            margin: 10px 10px 10px 0;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        .project-link:hover {
+            background-color: #218838;
+        }
+        .repo-link {
+            color: #17a2b8; /* Enlace al repositorio en azul/cian */
+            margin-left: 10px;
+            font-weight: normal;
         }
         ul {
-            list-style-type: none; /* Quitamos los puntos de la lista */
-            padding: 0;
+            list-style-type: disc; /* Usamos puntos para listas */
+            padding-left: 20px;
         }
-        li {
-            margin: 10px 0;
+        hr {
+            border: 0;
+            height: 1px;
+            background-color: #f48fb1;
+            margin: 20px 0;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <p class="emoji">🌸</p>
-        <h1>¡Hola! Soy ALANYS ORTEGA</h1>
+        <h1>¡Hola! Soy ALANYS MICHELLE ORTEGA </h1>
 
         <h2>Acerca de Mí</h2>
-        <p>Soy estudiante de Ingeniería Biomédica, y mi pasión principal es la electrónica. Me dedico a la intersección de la tecnología y la salud, buscando soluciones innovadoras.</p>
+        <p>Soy estudiante de Ingeniería Biomédica y mi pasión se centra en la electrónica y la intersección de la tecnología y la salud. Actualmente, estoy explorando el mundo del **Machine Learning** y el desarrollo web para crear soluciones innovadoras en el ámbito de la ciencia de datos.</p>
         
-        <p>Actualmente, estoy explorando el mundo del desarrollo web, y este proyecto es mi primer paso para crear mi propio sitio web con GitHub Pages.</p>
+        <h2>💻 Proyectos Destacados (Machine Learning)</h2>
         
-        <h2> Mis Intereses</h2>
+        <h3>1. Predicción de Costos de Seguros Médicos 🏥</h3>
+        <p>Proyecto completo de regresión basado en **Random Forest** (R² del 85.74%). El objetivo fue predecir el gasto médico individual y justificar el modelo con métricas de negocio (RMSE).</p>
+        
+        <a href="https://xoqkybvbyltjtsfpr3qqyf.streamlit.app/" target="_blank" class="project-link">
+            🚀 Ver Aplicación Web (Demo)
+        </a>
+        <a href="https://github.com/alanysmichelle812-commits/Seguro_Medico_Analisis" target="_blank" class="repo-link">
+            Ver Código en GitHub
+        </a>
+        
+        <hr>
+
+        <h3>2. Análisis de Patrones de Sueño 😴</h3>
+        <p>Análisis de datos para identificar patrones y correlaciones en hábitos de sueño, estrés y calidad de vida.</p>
+        
+        <a href="https://github.com/alanysmichelle812-commits/Analisis_Patrones_Sueno" target="_blank" class="project-link" style="background-color: #8A2BE2;">
+            Ver Código en GitHub
+        </a>
+        
+        <hr>
+
+        <h2>🌱 Habilidades Clave</h2>
         <ul>
-            <li>Diseño y programación de circuitos electrónicos.</li>
-            <li>Aprendizaje en lenguajes de programación web (HTML, CSS, y próximamente JavaScript).</li>
-            <li>Exploración de proyectos de código abierto.</li>
+            <li>**Machine Learning:** Scikit-learn, Random Forest, Regresión, Clasificación.</li>
+            <li>**Análisis de Datos:** Python, Pandas, NumPy, EDA.</li>
+            <li>**Desarrollo/Despliegue:** Streamlit, GitHub Pages, HTML, CSS.</li>
         </ul>
         
-        <h2> Contacto</h2>
-        <p>Puedes contactarme a través de mi perfil de GitHub.</p>
+        <h2>📬 Contacto</h2>
+        <p>Puedes seguir mi progreso y contactarme a través de:</p>
+        <ul>
+            <li>**GitHub:** [Mi perfil principal](https://github.com/alanysmichelle812-commits)</li>
+            <li>**Repositorio de IA:** [Fundamentos y Prácticas de Inteligencia Artificial](https://github.com/alanysmichelle812-commits/Inteligencia-artificial-)</li>
+        </ul>
         
     </div>
 </body>
